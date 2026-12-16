@@ -1,0 +1,12 @@
+.DS_Store
+.env*
+.venv/
+__pycache__/
+*.blend[0-9]*
+scene/checkpoints/
+renders/
+previews/
+process/
+assets/audio/
+*.key
+*.pem

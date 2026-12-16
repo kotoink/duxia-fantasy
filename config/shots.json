@@ -1,0 +1,444 @@
+[
+  {
+    "shot_id": "shot01",
+    "title": "The flood",
+    "start_sec": 0.0,
+    "end_sec": 5.0,
+    "camera": "shot01 | The flood",
+    "lens": 31,
+    "focus": "deep",
+    "action": "Waterline dolly left. A cold moon over the open book.",
+    "audio_cues": "Iron chime, contrabass, water",
+    "is_3d": true,
+    "first": 1,
+    "last": 120,
+    "path": [
+      [
+        [
+          23,
+          -179,
+          7.1
+        ],
+        [
+          0,
+          13,
+          14
+        ]
+      ],
+      [
+        [
+          16,
+          -168,
+          8.8
+        ],
+        [
+          0,
+          15,
+          15.1
+        ]
+      ],
+      [
+        [
+          9,
+          -157,
+          10.6
+        ],
+        [
+          0,
+          17,
+          17.5
+        ]
+      ]
+    ]
+  },
+  {
+    "shot_id": "shot02",
+    "title": "The keeper",
+    "start_sec": 5.0,
+    "end_sec": 10.0,
+    "camera": "shot02 | The keeper",
+    "lens": 37,
+    "focus": {
+      "fstop": 2.45,
+      "animated": true
+    },
+    "action": "Rise behind the Warden at the final step.",
+    "audio_cues": "Warden, staff chime",
+    "is_3d": true,
+    "first": 121,
+    "last": 240,
+    "path": [
+      [
+        [
+          -1.14,
+          -13.8,
+          7.54
+        ],
+        [
+          -0.05,
+          -7.59,
+          8.33
+        ]
+      ],
+      [
+        [
+          -0.49,
+          -12.66,
+          7.89
+        ],
+        [
+          0.044,
+          -7.52,
+          8.425
+        ]
+      ],
+      [
+        [
+          0.363,
+          -11.62,
+          8.11
+        ],
+        [
+          0.018,
+          -7.44,
+          8.391
+        ]
+      ]
+    ]
+  },
+  {
+    "shot_id": "shot03",
+    "title": "The theft",
+    "start_sec": 10.0,
+    "end_sec": 15.0,
+    "camera": "shot03 | The theft",
+    "lens": 58,
+    "focus": {
+      "fstop": 2.65,
+      "animated": true
+    },
+    "action": "Arc around the raised leather binding. The glyphs have been stolen.",
+    "audio_cues": "Leaves, brass, susurration",
+    "is_3d": true,
+    "first": 241,
+    "last": 360,
+    "path": [
+      [
+        [
+          1.901,
+          -3.524,
+          9.567
+        ],
+        [
+          0,
+          -0.48,
+          8.39
+        ]
+      ],
+      [
+        [
+          1.23,
+          -3.253,
+          9.89
+        ],
+        [
+          0,
+          -0.48,
+          8.469
+        ]
+      ],
+      [
+        [
+          0.29,
+          -3.063,
+          10.08
+        ],
+        [
+          0,
+          -0.48,
+          8.556
+        ]
+      ]
+    ]
+  },
+  {
+    "shot_id": "shot04",
+    "title": "The claimant",
+    "start_sec": 15.0,
+    "end_sec": 20.0,
+    "camera": "shot04 | The claimant",
+    "lens": 41,
+    "focus": {
+      "fstop": 3.2,
+      "animated": true
+    },
+    "action": "Over Eli’s shoulder as the cipher changes colour.",
+    "audio_cues": "Claimant, data interference",
+    "is_3d": true,
+    "first": 361,
+    "last": 480,
+    "path": [
+      [
+        [
+          -0.356,
+          -4.954,
+          8.742
+        ],
+        [
+          0.258,
+          -1.618,
+          8.379
+        ]
+      ],
+      [
+        [
+          -0.794,
+          -4.624,
+          8.704
+        ],
+        [
+          0.227,
+          -1.649,
+          8.471
+        ]
+      ],
+      [
+        [
+          -0.997,
+          -4.27,
+          8.86
+        ],
+        [
+          0.21,
+          -1.647,
+          8.453
+        ]
+      ]
+    ]
+  },
+  {
+    "shot_id": "shot05",
+    "title": "Semantics",
+    "start_sec": 20.0,
+    "end_sec": 25.0,
+    "camera": "shot05 | Semantics",
+    "lens": 72,
+    "focus": {
+      "fstop": 4.25,
+      "animated": true
+    },
+    "action": "The cipher wakes in eight groups. Push into the embossed eye.",
+    "audio_cues": "Pulses and confirmation tone",
+    "is_3d": true,
+    "first": 481,
+    "last": 600,
+    "path": [
+      [
+        [
+          -0.568,
+          -2.04,
+          10.14
+        ],
+        [
+          0,
+          -0.48,
+          8.622
+        ]
+      ],
+      [
+        [
+          -0.357,
+          -1.747,
+          10.16
+        ],
+        [
+          0,
+          -0.48,
+          8.683
+        ]
+      ],
+      [
+        [
+          -0.029,
+          -1.349,
+          10.035
+        ],
+        [
+          0,
+          -0.48,
+          8.704
+        ]
+      ]
+    ]
+  },
+  {
+    "shot_id": "shot06",
+    "title": "The bargain",
+    "start_sec": 25.0,
+    "end_sec": 28.5,
+    "camera": "shot06 | The bargain",
+    "lens": 29,
+    "focus": "deep",
+    "action": "Tilt over the claimant as the first halo rises.",
+    "audio_cues": "Claimant, rising harmonic",
+    "is_3d": true,
+    "first": 601,
+    "last": 684,
+    "path": [
+      [
+        [
+          1.458,
+          -6.428,
+          7.275
+        ],
+        [
+          0.025,
+          -1.232,
+          8.875
+        ]
+      ],
+      [
+        [
+          1.313,
+          -6.772,
+          7.401
+        ],
+        [
+          0.037,
+          -0.81,
+          9.59
+        ]
+      ],
+      [
+        [
+          1.16,
+          -7.145,
+          7.408
+        ],
+        [
+          0.0,
+          -0.86,
+          10.663
+        ]
+      ]
+    ]
+  },
+  {
+    "shot_id": "shot07",
+    "title": "Ascension",
+    "start_sec": 28.5,
+    "end_sec": 30.0,
+    "camera": "shot07 | Ascension",
+    "lens": 29,
+    "focus": "deep",
+    "action": "Cut to the roofline, where the glyph overtakes the building.",
+    "audio_cues": "Reverse chime",
+    "is_3d": true,
+    "first": 685,
+    "last": 720,
+    "path": [
+      [
+        [
+          -54,
+          -177,
+          31
+        ],
+        [
+          0,
+          13,
+          28
+        ]
+      ],
+      [
+        [
+          -49,
+          -190,
+          45
+        ],
+        [
+          0,
+          16,
+          40
+        ]
+      ],
+      [
+        [
+          -41,
+          -206,
+          59
+        ],
+        [
+          0,
+          19,
+          50
+        ]
+      ]
+    ]
+  },
+  {
+    "shot_id": "shot08",
+    "title": "The first reader",
+    "start_sec": 30.0,
+    "end_sec": 35.0,
+    "camera": "shot08 | The first reader",
+    "lens": 31,
+    "focus": "deep",
+    "action": "High orbit. The library goes dark and the eye opens.",
+    "audio_cues": "Impact, vacuum, machine",
+    "is_3d": true,
+    "first": 721,
+    "last": 840,
+    "path": [
+      [
+        [
+          76,
+          -217,
+          162
+        ],
+        [
+          0,
+          25,
+          49
+        ]
+      ],
+      [
+        [
+          48,
+          -237,
+          164
+        ],
+        [
+          0,
+          28,
+          51
+        ]
+      ],
+      [
+        [
+          13,
+          -251,
+          153
+        ],
+        [
+          0,
+          30,
+          53
+        ]
+      ]
+    ]
+  },
+  {
+    "shot_id": "end",
+    "title": "THE SOURCE CODE OF GOD",
+    "start_sec": 35,
+    "end_sec": 40,
+    "camera": null,
+    "lens": null,
+    "focus": null,
+    "action": "Typeset emblem / terminal",
+    "audio_cues": "Resonance",
+    "is_3d": false,
+    "first": 841,
+    "last": 960
+  }
+]

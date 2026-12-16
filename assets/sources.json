@@ -1,0 +1,123 @@
+[
+  {
+    "id": "medieval_blocks_03_Diffuse",
+    "file": "assets/textures/medieval_blocks_03_diff_1k.jpg",
+    "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/medieval_blocks_03/medieval_blocks_03_diff_1k.jpg",
+    "license": "CC0 1.0",
+    "author": "Rob Tuytel",
+    "downloaded_at": "2026-12-16T13:54:54.683983+08:00",
+    "purpose": "Diffuse",
+    "sha256": "3852b4a60e0f62d2914c895f884df8d58d8d12d788851d814859dae05b7620cf",
+    "notes": "https://polyhaven.com/a/medieval_blocks_03 | https://polyhaven.com/license"
+  },
+  {
+    "id": "medieval_blocks_03_Displacement",
+    "file": "assets/textures/medieval_blocks_03_disp_1k.jpg",
+    "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/medieval_blocks_03/medieval_blocks_03_disp_1k.jpg",
+    "license": "CC0 1.0",
+    "author": "Rob Tuytel",
+    "downloaded_at": "2026-12-16T13:54:56.292526+08:00",
+    "purpose": "Displacement",
+    "sha256": "7c0ba13dd4695647e2ac6fd0dbceb457497ce853d879a1d1d860a6301832bf8f",
+    "notes": "https://polyhaven.com/a/medieval_blocks_03 | https://polyhaven.com/license"
+  },
+  {
+    "id": "castle_brick_01_Diffuse",
+    "file": "assets/textures/castle_brick_01_diff_1k.jpg",
+    "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/castle_brick_01/castle_brick_01_diff_1k.jpg",
+    "license": "CC0 1.0",
+    "author": "Rob Tuytel",
+    "downloaded_at": "2026-12-16T13:55:01.916016+08:00",
+    "purpose": "Diffuse",
+    "sha256": "3823fdc4bcb37cc7b26fd7e3b2a80e82f5a23354d22d84eb0ca277909f923b2c",
+    "notes": "https://polyhaven.com/a/castle_brick_01 | https://polyhaven.com/license"
+  },
+  {
+    "id": "castle_brick_01_Displacement",
+    "file": "assets/textures/castle_brick_01_disp_1k.jpg",
+    "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/castle_brick_01/castle_brick_01_disp_1k.jpg",
+    "license": "CC0 1.0",
+    "author": "Rob Tuytel",
+    "downloaded_at": "2026-12-16T13:55:04.036369+08:00",
+    "purpose": "Displacement",
+    "sha256": "df7cf5fc4f54d0c639674eee3b8c27816bc9fc7e025e4023e1208a88a438ed19",
+    "notes": "https://polyhaven.com/a/castle_brick_01 | https://polyhaven.com/license"
+  },
+  {
+    "id": "roof_slates_02_Diffuse",
+    "file": "assets/textures/roof_slates_02_diff_1k.jpg",
+    "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/roof_slates_02/roof_slates_02_diff_1k.jpg",
+    "license": "CC0 1.0",
+    "author": "Rob Tuytel",
+    "downloaded_at": "2026-12-16T13:55:08.069716+08:00",
+    "purpose": "Diffuse",
+    "sha256": "de3d2729ab385c5f7dd7106d3b435c737f6d2c3ea8883cea37de53cec2a34867",
+    "notes": "https://polyhaven.com/a/roof_slates_02 | https://polyhaven.com/license"
+  },
+  {
+    "id": "roof_slates_02_Displacement",
+    "file": "assets/textures/roof_slates_02_disp_1k.jpg",
+    "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/roof_slates_02/roof_slates_02_disp_1k.jpg",
+    "license": "CC0 1.0",
+    "author": "Rob Tuytel",
+    "downloaded_at": "2026-12-16T13:55:10.504490+08:00",
+    "purpose": "Displacement",
+    "sha256": "7a75aab66664bc54dc16506cad0fb135216a3139d700637decca01426d6a203e",
+    "notes": "https://polyhaven.com/a/roof_slates_02 | https://polyhaven.com/license"
+  },
+  {
+    "id": "slate_floor_02_Diffuse",
+    "file": "assets/textures/slate_floor_02_diff_1k.jpg",
+    "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/slate_floor_02/slate_floor_02_diff_1k.jpg",
+    "license": "CC0 1.0",
+    "author": "Dimitrios Savva",
+    "downloaded_at": "2026-12-16T13:55:16.007741+08:00",
+    "purpose": "Diffuse",
+    "sha256": "c531c542b7c312051e27e896ca5beb2623d0f15457d81b8fb32a521d4183a670",
+    "notes": "https://polyhaven.com/a/slate_floor_02 | https://polyhaven.com/license"
+  },
+  {
+    "id": "slate_floor_02_Displacement",
+    "file": "assets/textures/slate_floor_02_disp_1k.jpg",
+    "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/slate_floor_02/slate_floor_02_disp_1k.jpg",
+    "license": "CC0 1.0",
+    "author": "Dimitrios Savva",
+    "downloaded_at": "2026-12-16T13:55:18.719224+08:00",
+    "purpose": "Displacement",
+    "sha256": "dc29a200cb30d0facebce26fed1cfd1ffe5ff981575b6cd60998118bf0aa9993",
+    "notes": "https://polyhaven.com/a/slate_floor_02 | https://polyhaven.com/license"
+  },
+  {
+    "id": "brown_leather_Diffuse",
+    "file": "assets/textures/brown_leather_albedo_1k.jpg",
+    "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_leather/brown_leather_albedo_1k.jpg",
+    "license": "CC0 1.0",
+    "author": "Rob Tuytel",
+    "downloaded_at": "2026-12-16T13:55:22.695229+08:00",
+    "purpose": "Diffuse",
+    "sha256": "7e9e1d6566d1fd91d4ceb4966c4820361e85d53a7a828b6bab3b2a093a876cd1",
+    "notes": "https://polyhaven.com/a/brown_leather | https://polyhaven.com/license"
+  },
+  {
+    "id": "brown_leather_Displacement",
+    "file": "assets/textures/brown_leather_disp_1k.jpg",
+    "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_leather/brown_leather_disp_1k.jpg",
+    "license": "CC0 1.0",
+    "author": "Rob Tuytel",
+    "downloaded_at": "2026-12-16T13:55:25.061669+08:00",
+    "purpose": "Displacement",
+    "sha256": "61851ee80242aecfafba907d7bc0ed954f6a9bd8e5ba9a870afa11490418d0dd",
+    "notes": "https://polyhaven.com/a/brown_leather | https://polyhaven.com/license"
+  },
+  {
+    "id": "qwantani_dusk_2_puresky_hdri",
+    "file": "assets/textures/qwantani_dusk_2_puresky_2k.exr",
+    "source_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/exr/2k/qwantani_dusk_2_puresky_2k.exr",
+    "license": "CC0 1.0",
+    "author": "Greg Zaal, Jarod Guest",
+    "downloaded_at": "2026-12-16T13:55:49.150610+08:00",
+    "purpose": "Dusk sky illumination and background",
+    "sha256": "f637dbe34a2f028c432354c2d31dec542d3aa670507366e63147956005457dfe",
+    "notes": "https://polyhaven.com/a/qwantani_dusk_2_puresky | https://polyhaven.com/license"
+  }
+]
